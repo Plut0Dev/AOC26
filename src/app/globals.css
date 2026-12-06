@@ -1,0 +1,9 @@
+body { margin: 0; font-family: var(--font-geist-sans), sans-serif; background: #0f2a1d; color: #f5f0e6; }
+main { max-width: 720px; margin: 0 auto; padding: 2rem 1rem; }
+a { color: #f2c14e; }
+.grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(100px, 1fr)); gap: 12px; }
+.door { aspect-ratio: 1; display: grid; place-items: center; font-size: 2rem; font-weight: 700; border-radius: 8px; text-decoration: none; }
+.open { background: #b3261e; color: #fff; }
+.open:hover { background: #d33a2f; }
+.closed { background: #1d3b2c; color: #5f7d6c; }
+.answer { font-family: var(--font-geist-mono), monospace; font-size: 1.5rem; background: #1d3b2c; padding: 1rem; border-radius: 8px; white-space: pre-wrap; }
