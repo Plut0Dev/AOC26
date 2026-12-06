@@ -1,7 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <project version="4">
   <component name="ChangeListManager">
-    <list default="true" id="a94c417a-62d0-46c9-8f72-75a6bea21e2c" name="Changes" comment="" />
+    <list default="true" id="a94c417a-62d0-46c9-8f72-75a6bea21e2c" name="Changes" comment="">
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/doors/day01.ts" beforeDir="false" afterPath="$PROJECT_DIR$/src/doors/day01.ts" afterDir="false" />
+    </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -17,6 +20,18 @@
   <component name="Git.Settings">
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
   </component>
+  <component name="GitHubPullRequestSearchHistory"><![CDATA[{
+  "lastFilter": {
+    "state": "OPEN",
+    "assignee": "Plut0Dev"
+  }
+}]]></component>
+  <component name="GithubPullRequestsUISettings"><![CDATA[{
+  "selectedUrlAndAccountId": {
+    "url": "https://github.com/Plut0Dev/AOC26.git",
+    "accountId": "2f00b3fe-700a-4616-afa2-b92fcec6582e"
+  }
+}]]></component>
   <component name="ProjectColorInfo">{
   &quot;associatedIndex&quot;: 1,
   &quot;fromUser&quot;: false
@@ -75,7 +90,7 @@
       <updated>1796523008952</updated>
       <workItem from="1796523009964" duration="185000" />
       <workItem from="1796523207927" duration="39000" />
-      <workItem from="1796523263361" duration="5296000" />
+      <workItem from="1796523263361" duration="6492000" />
     </task>
     <servers />
   </component>
