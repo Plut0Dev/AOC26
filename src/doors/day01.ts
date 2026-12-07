@@ -4,7 +4,7 @@ export function part1(input: string): string | number {
   let result = 0
   const inputs = input.split("\n")
   let countedInputs= new Map<string,number>()
-  inputs.map((id, i) => {
+  inputs.forEach((id, i) => {
     countedInputs.set(id,(countedInputs.get(id)??0) + 1)
   })
   let inputsByQuant = countedInputs.entries().toArray().sort((a, b) => b[1] - a[1])
@@ -17,7 +17,7 @@ export function part2(input: string): string | number {
   let result = 0
   const inputs = input.split("\n")
   let countedInputs= new Map<string,number>()
-  inputs.map((id, i) => {
+  inputs.forEach((id, i) => {
     countedInputs.set(id,(countedInputs.get(id)??0) + 1)
   })
   let inputsByQuant = countedInputs.entries().toArray().sort((a, b) => a[1] - b[1])
