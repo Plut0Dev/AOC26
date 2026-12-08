@@ -1,7 +1,7 @@
 // Türchen 04. `input` = Inhalt von inputs/04.txt (gleich für beide Teile).
 
-let musterCheck = (laenge: number, text: string) => {
-    let muster: string[] = []
+const musterCheck = (laenge: number, text: string) => {
+    const muster: string[] = []
     for (let i = 0; i < text.length; i++) {
         const zeichen = text[i]
         const platz = i % laenge
@@ -20,14 +20,6 @@ let musterCheck = (laenge: number, text: string) => {
 }
 
 export function part1(input: string): string | number {
-    let colors = {
-        red: "r",
-        green: "g",
-        orange: "o",
-        yellow: "y",
-        blue: "b",
-        violet: "v",
-    }
     let instructions = 0
 
     const lines = input.split("\n")
