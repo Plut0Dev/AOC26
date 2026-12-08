@@ -2,10 +2,7 @@
 <project version="4">
   <component name="ChangeListManager">
     <list default="true" id="a94c417a-62d0-46c9-8f72-75a6bea21e2c" name="Changes" comment="">
-      <change beforePath="$PROJECT_DIR$/.idea/inspectionProfiles/AOC26.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/inspectionProfiles/AOC26.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/inputs/05.txt" beforeDir="false" afterPath="$PROJECT_DIR$/inputs/05.txt" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/doors/day04.ts" beforeDir="false" afterPath="$PROJECT_DIR$/src/doors/day04.ts" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/src/doors/day05.ts" beforeDir="false" afterPath="$PROJECT_DIR$/src/doors/day05.ts" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
@@ -113,7 +110,9 @@
       <workItem from="1796523207927" duration="39000" />
       <workItem from="1796523263361" duration="30193000" />
       <workItem from="1796667822852" duration="1324000" />
-      <workItem from="1796699058990" duration="7256000" />
+      <workItem from="1796699058990" duration="11228000" />
+      <workItem from="1796710431201" duration="493000" />
+      <workItem from="1796744057369" duration="3556000" />
     </task>
     <servers />
   </component>
